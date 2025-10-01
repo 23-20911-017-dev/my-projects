@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Arshiya Shakeel - Portfolio</title>
+  <style>
+    /* Reset */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body, html {
+      height: 100%;
+      background: #f5f7fa;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+    }
+
+    .container {
+      display: flex;
+      width: 900px;
+      height: 450px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+      border-radius: 15px;
+      overflow: hidden;
+      background: #fff;
+    }
+
+    .profile {
+      background: #1f2937; /* dark slate */
+      color: #f3f4f6; /* light gray */
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 40px;
+      text-align: center;
+    }
+
+    .profile h2 {
+      margin-bottom: 20px;
+      font-size: 28px;
+      letter-spacing: 2px;
+    }
+
+    .profile p {
+      font-size: 18px;
+      margin: 8px 0;
+      opacity: 0.8;
+    }
+
+    .profile .email {
+      margin-top: 15px;
+      font-weight: bold;
+      font-size: 16px;
+      color: #60a5fa; /* light blue */
+    }
+
+    .about {
+      background: #4b6587; /* soft blue-gray */
+      color: white;
+      flex: 1;
+      padding: 40px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      border-left: 2px solid #3b506f;
+    }
+
+    .about h2 {
+      font-size: 28px;
+      margin-bottom: 20px;
+    }
+
+    .about p {
+      font-size: 18px;
+      line-height: 1.5;
+      opacity: 0.9;
+    }
+
+    .about .icon {
+      width: 100px;
+      height: 100px;
+      background: white;
+      border-radius: 50%;
+      margin-bottom: 20px;
+      align-self: center;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: #4b6587;
+      font-size: 50px;
+      font-weight: bold;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+      user-select: none;
+    }
+
+    @media(max-width: 800px) {
+      .container {
+        flex-direction: column;
+        height: auto;
+        width: 100%;
+      }
+      .profile, .about {
+        border-left: none;
+        border-bottom: 2px solid #3b506f;
+        padding: 30px 20px;
+      }
+      .about {
+        border-bottom: none;
+      }
+      .about .icon {
+        margin: 0 auto 15px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+
+    <div class="profile">
+      <h2>My Profile</h2>
+      <p><strong>Name:</strong> Arshiya Shakeel</p>
+      <p><strong>Contact No:</strong> 0988877333</p>
+      <p class="email">Email: arshiyashakeel@gmail.com</p>
+    </div>
+
+    <div class="about">
+      <h2>About Me</h2>
+      <div class="icon">👩‍💻</div>
+      <p>Hello there! I’m Arshiya Shakeel and I’m a Web Developer specializing in modern, responsive, and user-friendly websites. I create clean and attractive designs that provide excellent user experiences.</p>
+    </div>
+
+  </div>
+
+</body>
+</html>
